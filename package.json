@@ -1,0 +1,25 @@
+{
+  "name": "okna-ot-prirody-3",
+  "version": "1.0.0",
+  "description": "OknaLife App — прототип веб-приложения",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strit104/okna-ot-prirody-3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/strit104/okna-ot-prirody-3/issues"
+  },
+  "homepage": "https://strit104.github.io/okna-ot-prirody-3",
+  "devDependencies": {
+    "vite": "^7.1.11"
+  }
+}
